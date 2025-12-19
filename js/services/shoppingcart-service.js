@@ -17,7 +17,7 @@ class ShoppingCartService {
                 this.setCart(response.data)
 
                 this.updateCartDisplay()
-
+                this.loadCartPage();
             })
             .catch(error => {
 
